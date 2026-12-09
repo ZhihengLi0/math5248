@@ -7,7 +7,7 @@ The class follows along on a two-page worksheet; the worksheet is the submitted 
 | file | what |
 |---|---|
 | `Worksheet提交版.pdf` | **the product.** 2 pages, Letter. Page 1: a warm-up and the two tricks with blanks to fill in during the talk, plus three "try it after" questions. Page 2: why it works, the block theorem, existence via Fermat and Euler, order = period of 1/p, 142857 and Midy, references |
-| `PPT演讲版.pptx` / `PDF演讲版.pdf` | 9 slides, 16:9, English, speaker notes on every slide. Zhiheng 1–5 (warm-up, trick 1, the 9-mark clock, 999 = 27 × 37, "what about 7?"), Yueran 6–9 (trick 2, 1000 ≡ −1, Fermat and the order of 10, one sentence) |
+| `PPT演讲版.pptx` / `PDF演讲版.pdf` | 9 slides, 16:9, English, speaker notes on every slide. Zhiheng 1–5 (warm-up, trick 1, the 9-mark clock, 999 = 27 × 37, "what about 7?"), Yueran Gao 6–9 (trick 2, 1000 ≡ −1, Fermat and the order of 10, one sentence) |
 | `PPT完整版.pptx` / `PDF完整版.pdf` | 22 slides, English: every proof and example, composite d, chop-a-digit, 2ᵏ and 5ᵏ, ISBN-10, what we got wrong at first, theorem map. Linked from the worksheet; not presented |
 | `演讲稿.md`, `演讲稿.pdf` | speaker script, Chinese and English side by side, with timing per slide, stage directions, backup numbers for the tricks, likely questions and a glossary |
 | `演讲稿_英文.pdf` | the English-only script |
